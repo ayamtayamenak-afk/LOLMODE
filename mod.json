@@ -1,0 +1,49 @@
+{
+    "geode": "6.0.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "version": "v1.0.0",
+    "id": "player.custom-title",
+    "name": "Custom Menu Title",
+    "developer": "Player",
+    "description": "Replace the Geometry Dash logo on the main menu with your own text.",
+    "dependencies": {
+        "geode.node-ids": ">=v1.23.0"
+    },
+    "settings": {
+        "enabled": {
+            "type": "bool",
+            "name": "Enable Custom Title",
+            "default": true
+        },
+        "title-text": {
+            "type": "string",
+            "name": "Title Text",
+            "description": "Use English letters, numbers and basic symbols. Reopen the main menu to apply.",
+            "default": "My Dash"
+        },
+        "font": {
+            "type": "string",
+            "name": "Font",
+            "default": "Gold",
+            "one-of": ["Gold", "Big", "Chat"]
+        },
+        "scale": {
+            "type": "float",
+            "name": "Text Size",
+            "default": 1.5,
+            "min": 0.3,
+            "max": 3.0
+        },
+        "color": {
+            "type": "rgb",
+            "name": "Text Color",
+            "description": "Tints the text. White keeps the font's original colors.",
+            "default": "#FFFFFF"
+        }
+    }
+}
